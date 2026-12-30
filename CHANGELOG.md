@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.8.2 (2026-12-30)
+
+- Upgrade to `quick-xml` 0.43 ([#89])
+
+[#89]: https://github.com/hannobraun/3mf-rs/pull/89
+
 ## v0.8.1 (2026-10-20)
 
 - Update dependencies ([#78], [#80], [#81], [#84])
