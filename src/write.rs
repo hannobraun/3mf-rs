@@ -30,7 +30,7 @@ pub fn write<W: Write + io::Seek, M: Into<Model>>(writer: W, model: M) -> Result
     ser.indent(' ', 2);
     model.into().serialize(ser)?;
 
-    let mut xml_writer = Writer::new_with_indent(&mut archive, b' ', 2);
+    let mut xml_writer = Writer::new_with_indent(&mut archive, ' ', 2);
     xml_writer.write_event(Event::Decl(BytesDecl::new("1.0", Some("utf-8"), None)))?;
     xml_writer.write_indent()?;
     xml_writer.into_inner().write_all(xml.as_bytes())?;
